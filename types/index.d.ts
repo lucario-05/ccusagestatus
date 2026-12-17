@@ -17,6 +17,6 @@ export type Limit = {
 
 declare module 'claude-code' {
   interface PluginState {
-    'session-counters': { counts: Counts | null; models: Models | null; limits: Limit[] | null }
+    'ccusagestatus': { counts: Counts | null; models: Models | null; limits: Limit[] | null }
   }
 }

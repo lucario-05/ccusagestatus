@@ -1,5 +1,5 @@
 /**
- * session-counters: adds ` · Compactions: N · Subagents: R running / S spawned` to the end of
+ * ccusagestatus: adds ` · Compactions: N · Subagents: R running / S spawned` to the end of
  * the status line. N is how many times this session's main conversation has been compacted, S
  * how many subagents it has started (R of them still running). The subagents follow, counted by
  * model family, Opus first (` · Models: 4 Opus (1 running), 3 Fable (1 running), 2 Haiku`), so
@@ -23,9 +23,9 @@ import type { EngineInterface, Register } from 'claude-code'
 
 import type { Counts, Limit, Models } from '../types'
 
-const counts = atom({ plugin: 'session-counters', key: 'counts' } as const, null)
-const models = atom({ plugin: 'session-counters', key: 'models' } as const, null)
-const limits = atom({ plugin: 'session-counters', key: 'limits' } as const, null)
+const counts = atom({ plugin: 'ccusagestatus', key: 'counts' } as const, null)
+const models = atom({ plugin: 'ccusagestatus', key: 'models' } as const, null)
+const limits = atom({ plugin: 'ccusagestatus', key: 'limits' } as const, null)
 
 const compactionsKey = (id: string) => `count:${id}`
 const spawnedKey = (id: string) => `spawned:${id}`

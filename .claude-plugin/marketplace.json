@@ -1,5 +1,5 @@
 {
-  "name": "session-counters",
+  "name": "ccusagestatus",
   "owner": { "name": "lucario-05" },
-  "plugins": [{ "name": "session-counters", "source": "./" }]
+  "plugins": [{ "name": "ccusagestatus", "source": "./" }]
 }

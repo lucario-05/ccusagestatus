@@ -84,7 +84,7 @@ function engine(
 // What the status line reads now, the command's output `ccstatusline` among it.
 async function line($: Engine, text: string | null = 'ccstatusline', columns = 120, maxRows = 5) {
   const ui = await $.ui.mount({
-    plugin: 'session-counters',
+    plugin: 'ccusagestatus',
     component: 'StatusLine',
     surface: 'terminal',
     props: { text, isManaged: false, isWorking: false, maxRows, columns },

@@ -1,6 +1,6 @@
-# session-counters
+# ccusagestatus
 
-A Claude Code mod that adds to your status line:
+A Claude Code mod that adds your usage limits, compactions and subagents to the status line:
 
 ```
 125.1k (42.0%) · Compactions: 3 · Subagents: 0 running / 12 spawned
@@ -8,6 +8,8 @@ Models: 2 Opus, 7 Fable, 3 Haiku
 Session  ██████████████████████████████████████░░   95%  resets 22:30
 Week     ███████████████████████░░░░░░░░░░░░░░░░░   59%  resets Thu 13:00
 ```
+
+> **Want the context window counter too?** The `125.1k (42.0%)` at the start of the first line is not part of this mod. It comes from [ccstatusline](https://github.com/sirmalloc/ccstatusline), a separate free tool. Without it the mod works the same, and the line simply starts at `Compactions`. See [The context counter at the start of the line](#the-context-counter-at-the-start-of-the-line-optional) below for how to add it.
 
 - **Compactions**: how many times this conversation has been summarised to free up space.
 - **Subagents**: helpers Claude started, and how many are still running.
@@ -21,7 +23,7 @@ Counts are kept per conversation, so they survive a restart or `--resume`. Nothi
 At the prompt of Claude Code in a terminal, type:
 
 ```
-/plugin install session-counters --marketplace lucario-05/session-counters
+/plugin install ccusagestatus --marketplace lucario-05/ccusagestatus
 ```
 
 Answer `y` to add the marketplace, then press Enter to install it for your user. It works straight away.
@@ -29,10 +31,10 @@ Answer `y` to add the marketplace, then press Enter to install it for your user.
 From a shell instead:
 
 ```
-claude plugin install session-counters --marketplace lucario-05/session-counters
+claude plugin install ccusagestatus --marketplace lucario-05/ccusagestatus
 ```
 
-In the desktop app: click **+** next to the prompt box, then **Plugins**, **Add marketplace** with `lucario-05/session-counters`, then **Add plugin**.
+In the desktop app: click **+** next to the prompt box, then **Plugins**, **Add marketplace** with `lucario-05/ccusagestatus`, then **Add plugin**.
 
 ## The context counter at the start of the line (optional)
 
@@ -49,5 +51,5 @@ The version is pinned so it does not change under you; `@latest` would run whate
 ## Remove
 
 ```
-/plugin uninstall session-counters
+/plugin uninstall ccusagestatus
 ```
