@@ -1,0 +1,5 @@
+{
+  "name": "session-counters",
+  "owner": { "name": "lucario-05" },
+  "plugins": [{ "name": "session-counters", "source": "./" }]
+}

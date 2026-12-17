@@ -1,0 +1,6 @@
+{
+  "name": "session-counters",
+  "version": "0.7.0",
+  "description": "Adds this session's compactions and subagents to the status line, and a row for each rate-limit window under it.",
+  "types": "./types/index.d.ts"
+}
