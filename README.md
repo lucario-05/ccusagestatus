@@ -53,3 +53,7 @@ The version is pinned so it does not change under you; `@latest` would run whate
 ```
 /plugin uninstall ccusagestatus
 ```
+
+## License
+
+[MIT](LICENSE)
